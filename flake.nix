@@ -20,7 +20,7 @@
         f (if system == "x86_64-darwin" then nixpkgs-darwin.legacyPackages.${system} else nixpkgs.legacyPackages.${system})
       );
       
-      version = "2.4.2";
+      version = "2.4.3";
       
     in {
       packages = forEachSystem (pkgs: 
@@ -31,19 +31,19 @@
           platformInfo = {
             x86_64-linux = {
               asset = "opencode-desktop-linux-amd64.deb";
-              hash = "sha256-yceQiEChFDJb/+K0RigPIg/pVdf3T+7AvHH+HEKUXYo=";
+              hash = "sha256-K8pr5+uUSWIspz1JO7yknHYeXtq7WUymvV8o5nyJCXk=";
             };
             aarch64-linux = {
               asset = "opencode-desktop-linux-arm64.deb";
-              hash = "sha256-sgQnGFzFk5Uqp5zQGM5n1e4RpsN4s3tQIkw1zapp9TI=";
+              hash = "sha256-Uoad9HxPDQZmCmShh+evpgGOHcvEypxvl9aHPOTWcFA=";
             };
             aarch64-darwin = {
               asset = "opencode-desktop-mac-arm64.app.tar.gz";
-              hash = "sha256-zFkHycNjeF/9IlMv4D4WDsNjB1ArnE0WXrfyv7yh5ok=";
+              hash = "sha256-GtIGnAknWDvu5ZyApsechWUpgtkRlM5/Mv5Fg5hSvRo=";
             };
             x86_64-darwin = {
               asset = "opencode-desktop-mac-x64.app.tar.gz";
-              hash = "sha256-ENfqdvbOzoTfJ8S4bBcQ6a6Y4eks6EyubzHu5MCTNkY=";
+              hash = "sha256-ohYTE6DCrmD9PGrIumQgLKThd5Fu5kXbtVGnW9/H4Ls=";
             };
           };
           
